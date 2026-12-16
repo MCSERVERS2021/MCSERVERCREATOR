@@ -1,4 +1,4 @@
 {
-  "payload": "{\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"mode\":\"strict\",\"policyId\":\"8410bc32-96e5-4b30-b092-bbd3803de49e\",\"maintenance\":false,\"force\":false,\"issuedAt\":1797401711688}",
-  "signature": "wxZIhGMCS3u8CquIOH4iGrZvKYWWdYXVhuQ0cFNynLxDdFzUfeUnlUVj4peE1ZG76DIsOhQEmixrHujEXmc6Dw=="
+  "payload": "{\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"mode\":\"strict\",\"policyId\":\"8410bc32-96e5-4b30-b092-bbd3803de49e\",\"maintenance\":false,\"force\":false,\"issuedAt\":1797402515109,\"schedule\":null}",
+  "signature": "i0HC6GIbj/ZdaGtjOdTZ18N+EEGkyYgK9CMNyxisQOrkOR1vQ8fP/y0IgTuJc6aXPNL3yucTFEteSoPg3yFqAA=="
 }
