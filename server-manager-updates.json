@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"5.0.0\",\"url\":\"https://github.com/MCSERVERS2021/MCSERVERCREATOR/releases/download/v5.0.0/server-manager-5.0.0.exe\",\"sha256\":\"1d9c071a9854a8f8306107625dece86d7df50a45f7eb6c4b34497c1358186928\",\"force\":true,\"maintenance\":false,\"mode\":\"normal\",\"policyId\":\"4863fa4b-d197-4289-a53d-64b7291333b9\",\"schedule\":null,\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"issuedAt\":1797474459283}",
-  "signature": "c4dpx11W26NSCFu/XMm9rQ34Gd36vZtgqNodx62XnCMrHnwDM/SP1T0NDs64ySEJdjc8pyN7anO3cwV1GpXuBw=="
+  "payload": "{\"version\":\"5.0.0\",\"url\":\"https://github.com/MCSERVERS2021/MCSERVERCREATOR/releases/download/v5.0.0/server-manager-5.0.0.exe\",\"sha256\":\"1d9c071a9854a8f8306107625dece86d7df50a45f7eb6c4b34497c1358186928\",\"force\":true,\"maintenance\":false,\"mode\":\"full\",\"policyId\":\"ad11c5b9-2648-44d9-b271-d4b896cb6739\",\"schedule\":null,\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"issuedAt\":1797474529588}",
+  "signature": "pnxjUXpA8k2TdlE+0CF4wUji0PnxmqJq39AZTO/Elzp1lqW+ttXH27Q6rTqmRb1csxEjh7x2p3f/uhKYfzKGCg=="
 }
