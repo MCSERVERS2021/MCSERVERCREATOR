@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"4.0.3\",\"url\":\"https://github.com/MCSERVERS2021/MCSERVERCREATOR/releases/download/v4.0.3/server-manager-4.0.3.exe\",\"sha256\":\"82fce658eac9c7ff6d255aad77a7a469402817d4bab82de9615d97b3175ac1a4\",\"force\":true,\"maintenance\":false,\"mode\":\"normal\",\"policyId\":\"06de9a3a-97a1-400b-83ad-2ea674da32ff\",\"schedule\":{\"id\":\"6f7a479e-a3f7-4b16-b9db-aa01c4d7f110\",\"mode\":\"service\",\"start\":\"2026-12-17T01:50:00.000Z\",\"end\":null},\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"issuedAt\":1797469192926}",
-  "signature": "rg87iGc7m8pXy+qj9SpLrV9ZgeDDWDPZsgEkDE5NeeH8F0SvCdMW9qdyyIlBnUg7s+Txs92qNh1hYqLMAMjzAw=="
+  "payload": "{\"version\":\"4.0.3\",\"url\":\"https://github.com/MCSERVERS2021/MCSERVERCREATOR/releases/download/v4.0.3/server-manager-4.0.3.exe\",\"sha256\":\"82fce658eac9c7ff6d255aad77a7a469402817d4bab82de9615d97b3175ac1a4\",\"force\":true,\"maintenance\":false,\"mode\":\"normal\",\"policyId\":\"06de9a3a-97a1-400b-83ad-2ea674da32ff\",\"schedule\":null,\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"issuedAt\":1797469321130}",
+  "signature": "Zu8V4D4QnOrpBfkkKxKXC0KNR3o0vvBNBK1UavVCPxD89SJgX2kkGpggJCjnPfOcwLUfLYZWkgGJgdDPVgO7Dg=="
 }
