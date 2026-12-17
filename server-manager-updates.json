@@ -1,4 +1,4 @@
 {
-  "payload": "{\"flightPolicy\":null,\"updateHeld\":false,\"installAt\":\"2026-12-17T04:15:00.000Z\",\"notes\":\"\",\"version\":\"5.2.1\",\"url\":\"https://github.com/MCSERVERS2021/MCSERVERCREATOR/releases/download/v5.2.1/server-manager-5.2.1.exe\",\"sha256\":\"58b9fadee5037b4fd04d39fdb05203bc0a5ca65188b11c84caf2afbf45580c31\",\"force\":true,\"maintenance\":false,\"mode\":\"normal\",\"policyId\":\"f25e0c1e-e6f5-4e16-9dfd-b1d80ddb8f47\",\"schedule\":null,\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"issuedAt\":1797480328890}",
-  "signature": "+GZZ7XLwQ21v5lItTU6hqp6PyIORxiH5P4MwAM/GZUDDEFenzr4pm1NgR7SRP0Snt8PgAM0H7ko2XaaGSw33CA=="
+  "payload": "{\"flightPolicy\":null,\"updateHeld\":false,\"installAt\":\"2026-12-17T04:14:00.000Z\",\"notes\":\"\",\"version\":\"5.2.2\",\"url\":\"https://github.com/MCSERVERS2021/MCSERVERCREATOR/releases/download/v5.2.2/server-manager-5.2.2.exe\",\"sha256\":\"8092a38dc553b2fccb342841c5f787e472f42566d0c1d05c0d2aa3f3e310bce7\",\"force\":true,\"maintenance\":false,\"mode\":\"normal\",\"policyId\":\"c8163b05-da8f-48e7-819c-6eaa89f47ac1\",\"schedule\":null,\"repository\":\"MCSERVERS2021/MCSERVERCREATOR\",\"issuedAt\":1797480488266}",
+  "signature": "iHe6wRcNcB3RmmeWRVnp5XIwwccOUsYv1UMPgeq53H+PROoG06rztxpY3nifKkL8rvGn33txYL5cqHBxk48bDw=="
 }
